@@ -42,6 +42,8 @@ INSTALLED_APPS = [
     'users',
     'customers',
     'rest_framework',
+    'products',
+    'invoices',
 ]
 
 MIDDLEWARE = [
