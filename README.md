@@ -25,5 +25,5 @@ Supports Customers, Products, and Invoices with multi-item functionality.
 ## Setup Instructions
 1. Clone the repository
    ```bash
-   git clone https://github.com/YOUR_USERNAME/django-trade-invoice-api.git
+   git clone https://github.com/amir-dvlp71/django-trade-invoice-api.git
    cd django-trade-invoice-api
